@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#242426"/>
+    <stop offset="1" stop-color="#171719"/>
+  </linearGradient>
+  <linearGradient id="good" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9bcf8b"/>
+    <stop offset="1" stop-color="#4f9468"/>
+  </linearGradient>
+  <linearGradient id="bad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f28b79"/>
+    <stop offset="1" stop-color="#b94d4d"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="14"/>
+  </filter>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<circle cx="930" cy="320" r="250" fill="#ffdb70" opacity=".045"/>
+<circle cx="280" cy="650" r="220" fill="#79a7a0" opacity=".04"/>
+<text x="72" y="92" fill="#ffdb70" font-family="Poppins,Arial,sans-serif" font-size="27" font-weight="600" letter-spacing="4">DATA SCIENCE  ·  MACHINE LEARNING</text>
+<text x="72" y="174" fill="#f1f1f1" font-family="Poppins,Arial,sans-serif" font-size="61" font-weight="700">Fruit Quality</text>
+<text x="72" y="244" fill="#f1f1f1" font-family="Poppins,Arial,sans-serif" font-size="61" font-weight="700">Classification</text>
+<text x="75" y="294" fill="#a9a9ad" font-family="Poppins,Arial,sans-serif" font-size="25">Predicting good vs. bad fruit with machine learning</text>
+
+<!-- subtle panel -->
+<rect x="72" y="355" width="1056" height="365" rx="28" fill="#29292c" stroke="#414145" stroke-width="2"/>
+<text x="118" y="408" fill="#a9a9ad" font-family="Poppins,Arial,sans-serif" font-size="19" letter-spacing="2">QUALITY PREDICTION</text>
+
+<!-- Good apple illustration -->
+<ellipse cx="337" cy="638" rx="118" ry="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<path d="M337 493 C312 460 275 467 249 486 C201 521 203 606 245 654 C271 684 309 682 337 669 C366 683 405 681 431 650 C472 601 464 520 421 488 C393 467 360 462 337 493Z" fill="url(#good)" stroke="#b9dfa9" stroke-width="5"/>
+<path d="M337 493 C331 470 344 445 365 430" fill="none" stroke="#8a6542" stroke-width="13" stroke-linecap="round"/>
+<path d="M356 454 C382 424 422 431 434 451 C407 474 378 477 356 454Z" fill="#80b77d"/>
+<path d="M255 535 C267 512 285 502 302 501" fill="none" stroke="#d4f0c8" stroke-width="10" stroke-linecap="round" opacity=".4"/>
+<circle cx="290" cy="570" r="7" fill="#dff2d4" opacity=".45"/>
+<text x="337" y="697" text-anchor="middle" fill="#9bcf8b" font-family="Poppins,Arial,sans-serif" font-size="23" font-weight="600">GOOD</text>
+
+<!-- Bad apple illustration -->
+<ellipse cx="835" cy="638" rx="118" ry="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<path d="M835 493 C810 460 773 467 747 486 C699 521 701 606 743 654 C769 684 807 682 835 669 C864 683 903 681 929 650 C970 601 962 520 919 488 C891 467 858 462 835 493Z" fill="url(#bad)" stroke="#f3a395" stroke-width="5"/>
+<path d="M835 493 C829 470 842 445 863 430" fill="none" stroke="#8a6542" stroke-width="13" stroke-linecap="round"/>
+<path d="M854 454 C880 424 920 431 932 451 C905 474 876 477 854 454Z" fill="#80a66e"/>
+<path d="M752 535 C764 512 782 502 799 501" fill="none" stroke="#ffd0c5" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+<path d="M876 558 l18 -8 M886 577 l16 -5 M861 598 l19 -6" stroke="#923f42" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+<text x="835" y="697" text-anchor="middle" fill="#f28b79" font-family="Poppins,Arial,sans-serif" font-size="23" font-weight="600">BAD</text>
+
+<!-- classifier connector -->
+<path d="M480 548 C540 505 620 505 680 548" fill="none" stroke="#ffdb70" stroke-width="5" stroke-dasharray="10 12"/>
+<rect x="516" y="523" width="128" height="58" rx="15" fill="#37373a" stroke="#ffdb70" stroke-width="2"/>
+<text x="580" y="560" text-anchor="middle" fill="#ffdb70" font-family="Poppins,Arial,sans-serif" font-size="22" font-weight="700">SVM</text>
+
+<!-- accuracy panel -->
+<rect x="72" y="758" width="1056" height="94" rx="22" fill="#303033" stroke="#49494d" stroke-width="2"/>
+<text x="112" y="796" fill="#a9a9ad" font-family="Poppins,Arial,sans-serif" font-size="18" letter-spacing="1.5">VALIDATION ACCURACY</text>
+<text x="112" y="835" fill="#ffdb70" font-family="Poppins,Arial,sans-serif" font-size="39" font-weight="700">90.4%</text>
+<line x1="450" y1="780" x2="450" y2="832" stroke="#55555a" stroke-width="2"/>
+<text x="496" y="796" fill="#a9a9ad" font-family="Poppins,Arial,sans-serif" font-size="18" letter-spacing="1.5">SELECTED MODEL</text>
+<text x="496" y="835" fill="#f1f1f1" font-family="Poppins,Arial,sans-serif" font-size="30" font-weight="600">SVM · RBF Kernel</text>
+<text x="1080" y="834" text-anchor="end" fill="#8f8f95" font-family="Poppins,Arial,sans-serif" font-size="17">Python</text>
+</svg>
